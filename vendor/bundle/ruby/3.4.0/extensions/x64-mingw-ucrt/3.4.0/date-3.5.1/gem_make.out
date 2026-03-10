@@ -1,0 +1,29 @@
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/date-3.5.1/ext/date
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+checking for rb_category_warn()... yes
+checking for timezone in time.h with -Werror... no
+checking for altzone in time.h with -Werror... no
+creating Makefile
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-m6os8j sitelibdir\=./.gem.20260306-27088-m6os8j clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-m6os8j sitelibdir\=./.gem.20260306-27088-m6os8j
+generating date_core-x64-mingw-ucrt.def
+bash.exe: warning: could not find /tmp, please create!
+compiling date_core.c
+compiling date_parse.c
+compiling date_strftime.c
+compiling date_strptime.c
+linking shared-object date_core.so
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-m6os8j sitelibdir\=./.gem.20260306-27088-m6os8j install
+bash.exe: warning: could not find /tmp, please create!
+/usr/bin/install -c -m 0755 date_core.so ./.gem.20260306-27088-m6os8j
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-m6os8j sitelibdir\=./.gem.20260306-27088-m6os8j clean
+bash.exe: warning: could not find /tmp, please create!

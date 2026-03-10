@@ -1,0 +1,27 @@
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/ext/bootsnap
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+checking for fdatasync() in unistd.h... no
+checking for fstatat() in sys/stat.h... no
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-a2o8pl sitelibdir\=./.gem.20260306-27088-a2o8pl clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-a2o8pl sitelibdir\=./.gem.20260306-27088-a2o8pl
+generating bootsnap-x64-mingw-ucrt.def
+bash.exe: warning: could not find /tmp, please create!
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.so
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-a2o8pl sitelibdir\=./.gem.20260306-27088-a2o8pl install
+bash.exe: warning: could not find /tmp, please create!
+/usr/bin/install -c -m 0755 bootsnap.so ./.gem.20260306-27088-a2o8pl/bootsnap
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-a2o8pl sitelibdir\=./.gem.20260306-27088-a2o8pl clean
+bash.exe: warning: could not find /tmp, please create!

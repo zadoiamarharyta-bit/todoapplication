@@ -1,0 +1,24 @@
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/erb-6.0.2/ext/erb/escape
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-vz2bvz sitelibdir\=./.gem.20260306-27088-vz2bvz clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-vz2bvz sitelibdir\=./.gem.20260306-27088-vz2bvz
+generating escape-x64-mingw-ucrt.def
+bash.exe: warning: could not find /tmp, please create!
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-vz2bvz sitelibdir\=./.gem.20260306-27088-vz2bvz install
+bash.exe: warning: could not find /tmp, please create!
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260306-27088-vz2bvz/erb
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-vz2bvz sitelibdir\=./.gem.20260306-27088-vz2bvz clean
+bash.exe: warning: could not find /tmp, please create!

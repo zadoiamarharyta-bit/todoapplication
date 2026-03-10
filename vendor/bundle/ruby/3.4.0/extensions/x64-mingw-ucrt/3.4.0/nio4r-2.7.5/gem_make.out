@@ -1,0 +1,18 @@
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-3k739j sitelibdir\=./.gem.20260306-27088-3k739j clean
+make: *** Нема правила для створення цілі "clean".  Зупинка.
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-3k739j sitelibdir\=./.gem.20260306-27088-3k739j
+make: Ціль "all" не вимагає виконання команд.
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-3k739j sitelibdir\=./.gem.20260306-27088-3k739j install
+make: Ціль "install" не вимагає виконання команд.
+
+current directory: C:/RubyProjects/todo_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260306-27088-3k739j sitelibdir\=./.gem.20260306-27088-3k739j clean
+make: *** Нема правила для створення цілі "clean".  Зупинка.

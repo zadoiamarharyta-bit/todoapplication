@@ -1,0 +1,21 @@
+default_sqlite: &default_sqlite
+  adapter: sqlite3
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  timeout: 5000
+
+default_sqlserver: &default_sqlserver
+  adapter: sqlserver
+  host: <%= ENV['DB_HOST'] || 'localhost' %>
+  port: 1433
+  username: <%= ENV['DB_USER'] || 'sa' %>
+  password: <%= ENV['DB_PASSWORD'] || 'YourStrongPassword123' %>
+  timeout: 5000
+
+development:
+  primary:
+    <<: *default_sqlite
+    database: storage/development.sqlite3
+
+  sqlserver_db:
+    <<: *default_sqlserver
+    database: todo_sqlserver
